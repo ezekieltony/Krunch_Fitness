@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Krunch Fitness</title>
+<meta name="description" content="Contact Krunch Fitness in Thane West to book a trial or ask about membership.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="cursor"></div>
+<header class="site-header">
+  <div class="wrap nav">
+    <a href="../index.html" class="logo">Krunch<span>.</span>Fitness</a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+    <ul>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Training</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<section class="page-hero">
+  <div class="wrap">
+    <span class="eyebrow">Contact</span>
+    <h1 style="font-size:clamp(3rem,9vw,8rem)">Let's<br>train</h1>
+  </div>
+</section>
+
+<section>
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <h2 style="font-size:clamp(2rem,4vw,3.4rem)">Book a trial</h2>
+      <form id="enquiry" data-to="ezekieltony04@gmail.com" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <label for="interest">I am interested in</label>
+        <select id="interest" name="interest">
+          <option>Gym workout</option><option>Cardio</option><option>CrossFit</option><option>Kickboxing</option><option>Abs workout</option>
+        </select>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+        <button class="btn" type="submit">Send enquiry <span class="arr">&rarr;</span></button>
+        <p class="form-msg" role="status"></p>
+      </form>
+    </div>
+    <div class="info reveal d1">
+      <h2 style="font-size:clamp(2rem,4vw,3.4rem);margin-bottom:32px">Find us</h2>
+      <p><b>Location</b>Krunch Fitness, Thane West, Maharashtra</p>
+      <p><b>Directions</b><a href="https://maps.app.goo.gl/Rym64FE68PMqbaeLA" target="_blank" rel="noopener" style="border-bottom:2px solid var(--accent)">Open in Google Maps</a></p>
+      <p><b>Timings</b>Please confirm current hours with the gym.</p>
+      <div class="mapbox">
+        <iframe title="Map of Krunch Fitness" loading="lazy" src="https://www.google.com/maps?q=19.2296894,72.9851148&z=16&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-big" aria-hidden="true">Krunch</div>
+    <div class="foot-grid">
+      <div><h4>Krunch Fitness</h4><p style="color:#bdb9b1;max-width:36ch">Gym, cardio, CrossFit and kickboxing in Thane West.</p></div>
+      <div><h4>Explore</h4><ul><li><a href="../index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Training</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Find us</h4><ul><li><a href="https://maps.app.goo.gl/Rym64FE68PMqbaeLA" target="_blank" rel="noopener">Open in Google Maps</a></li><li>Thane West, Maharashtra</li></ul></div>
+    </div>
+    <p class="copy">&copy; 2026 Krunch Fitness. Website built as a student web development project.</p>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+</body>
+</html>
